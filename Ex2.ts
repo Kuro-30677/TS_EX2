@@ -39,7 +39,7 @@ class Student {
     this.courses.forEach((c, index) => {
       console.log(`  วิชา ${index + 1}: ${c.name}, เกรด: ${c.grade}`);
     });
-    console.log(`  👉 เกรดเฉลี่ย: ${this.getAverage()}`);
+    console.log(`  เกรดเฉลี่ย: ${this.getAverage()}`);
   }
 }
 
